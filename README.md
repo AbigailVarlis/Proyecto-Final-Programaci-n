@@ -1,7 +1,5 @@
 # Proyecto Final: Mini-Pipeline de Análisis de Texto y Estadísticas (NLP Básico)
-**Alumno:** Jessica Abigail Tovar Solis
-**Materia:** Programación Aplicada I
-**Grupo:** A1
+**Alumno:** Jessica Abigail Tovar Solis | **Materia:** Programación Aplicada | **Grupo:** A1
 
 Programa que analiza un archivo de texto y calcula estadísticas básicas, métricas de vocabulario y el sentimiento global del texto.
 
